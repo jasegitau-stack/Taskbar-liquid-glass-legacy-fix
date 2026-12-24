@@ -1,0 +1,34 @@
+# Windows 11 Taskbar Styler settings
+# Use the built-in DockLike theme, with extra room for tray icons.
+theme: DockLike
+clickThroughTaskbar: true
+controlStyles:
+  - target: "Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid"
+    styles:
+      - "CornerRadius=18"
+  - target: "SystemTray.SystemTrayFrame > StackPanel#SystemTrayFrameGrid, SystemTray.SystemTrayFrame > Grid#SystemTrayFrameGrid"
+    styles:
+      - "Padding=4,0,4,0"
+      - "Width=Auto"
+  - target: "SystemTray.OmniButton#ControlCenterButton"
+    styles:
+      - "Width=Auto"
+      - "Padding=4,0,4,0"
+  - target: "SystemTray.OmniButton#ControlCenterButton > Grid > ContentPresenter > ItemsPresenter > StackPanel > ContentPresenter > SystemTray.IconView#SystemTrayIcon"
+    styles:
+      - "Width=Auto"
+      - "MinWidth=22"
+      - "Padding=2,0,2,0"
+  - target: "SystemTray.Stack#NotifyIconStack"
+    styles:
+      - "Width=Auto"
+  - target: "SystemTray.NotifyIconView#NotifyItemIcon"
+    styles:
+      - "Width=Auto"
+      - "MinWidth=20"
+      - "Padding=2,0,2,0"
+  - target: "SystemTray.ChevronIconView"
+    styles:
+      - "Width=Auto"
+      - "MinWidth=22"
+      - "Padding=2,0,2,0"
